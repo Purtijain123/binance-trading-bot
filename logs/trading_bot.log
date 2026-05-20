@@ -1,0 +1,124 @@
+2026-05-21 00:54:21 | ERROR | trading_bot | Validation error: API key and secret are required. Set BINANCE_API_KEY and BINANCE_API_SECRET or pass them via CLI.
+2026-05-21 00:55:06 | INFO | trading_bot | Validated request: OrderRequest(symbol='BTCUSDT', side='BUY', order_type='MARKET', quantity='0.001', price=None)
+2026-05-21 00:55:06 | INFO | trading_bot | PUBLIC GET /fapi/v1/time params=None status=200
+2026-05-21 00:55:06 | INFO | trading_bot | Time synced. server_time=1779305106774 local_time=1779305106831 offset_ms=-57
+2026-05-21 00:55:06 | INFO | trading_bot | SIGNED POST /fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001', 'newOrderRespType': 'RESULT', 'timestamp': 1779305106775, 'recvWindow': 5000}
+2026-05-21 00:55:06 | INFO | trading_bot | SIGNED RESPONSE POST /fapi/v1/order status=401 body={"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2026-05-21 00:55:06 | ERROR | trading_bot | Binance API error: Binance API error: Invalid API-key, IP, or permissions for action
+2026-05-21 00:55:24 | INFO | trading_bot | Validated request: OrderRequest(symbol='BTCUSDT', side='BUY', order_type='MARKET', quantity='0.001', price=None)
+2026-05-21 00:55:24 | INFO | trading_bot | PUBLIC GET /fapi/v1/time params=None status=200
+2026-05-21 00:55:24 | INFO | trading_bot | Time synced. server_time=1779305124487 local_time=1779305124538 offset_ms=-51
+2026-05-21 00:55:24 | INFO | trading_bot | SIGNED POST /fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001', 'newOrderRespType': 'RESULT', 'timestamp': 1779305124488, 'recvWindow': 5000}
+2026-05-21 00:55:24 | INFO | trading_bot | SIGNED RESPONSE POST /fapi/v1/order status=401 body={"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2026-05-21 00:55:24 | ERROR | trading_bot | Binance API error: Binance API error: Invalid API-key, IP, or permissions for action
+2026-05-21 01:40:49 | INFO | trading_bot | Validated request: OrderRequest(symbol='BTCUSDT', side='BUY', order_type='MARKET', quantity='0.001', price=None)
+2026-05-21 01:40:50 | INFO | trading_bot | PUBLIC GET /fapi/v1/time params=None status=200
+2026-05-21 01:40:50 | INFO | trading_bot | Time synced. server_time=1779307849967 local_time=1779307850018 offset_ms=-51
+2026-05-21 01:40:50 | INFO | trading_bot | SIGNED POST /fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001', 'newOrderRespType': 'RESULT', 'timestamp': 1779307849967, 'recvWindow': 5000}
+2026-05-21 01:40:50 | INFO | trading_bot | SIGNED RESPONSE POST /fapi/v1/order status=401 body={"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2026-05-21 01:40:50 | ERROR | trading_bot | Binance API error: Binance API error: Invalid API-key, IP, or permissions for action
+2026-05-21 01:41:41 | INFO | trading_bot | Validated request: OrderRequest(symbol='BTCUSDT', side='BUY', order_type='MARKET', quantity='0.001', price=None)
+2026-05-21 01:41:42 | INFO | trading_bot | PUBLIC GET /fapi/v1/time params=None status=200
+2026-05-21 01:41:42 | INFO | trading_bot | Time synced. server_time=1779307902139 local_time=1779307902202 offset_ms=-63
+2026-05-21 01:41:42 | INFO | trading_bot | SIGNED POST /fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001', 'newOrderRespType': 'RESULT', 'timestamp': 1779307902139, 'recvWindow': 5000}
+2026-05-21 01:41:42 | INFO | trading_bot | SIGNED RESPONSE POST /fapi/v1/order status=401 body={"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2026-05-21 01:41:42 | ERROR | trading_bot | Binance API error: Binance API error: Invalid API-key, IP, or permissions for action
+2026-05-21 01:44:32 | INFO | trading_bot | Validated request: OrderRequest(symbol='BTCUSDT', side='BUY', order_type='MARKET', quantity='0.001', price=None)
+2026-05-21 01:44:32 | INFO | trading_bot | PUBLIC GET /fapi/v1/time params=None status=200
+2026-05-21 01:44:32 | INFO | trading_bot | Time synced. server_time=1779308072699 local_time=1779308072747 offset_ms=-48
+2026-05-21 01:44:32 | INFO | trading_bot | SIGNED POST /fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001', 'newOrderRespType': 'RESULT', 'timestamp': 1779308072699, 'recvWindow': 5000}
+2026-05-21 01:44:32 | INFO | trading_bot | SIGNED RESPONSE POST /fapi/v1/order status=401 body={"code":-2014,"msg":"API-key format invalid."}
+2026-05-21 01:44:32 | ERROR | trading_bot | Binance API error: Binance API error: API-key format invalid.
+2026-05-21 01:48:36 | INFO | trading_bot | Validated request: OrderRequest(symbol='BTCUSDT', side='BUY', order_type='MARKET', quantity='0.001', price=None)
+2026-05-21 01:48:37 | INFO | trading_bot | PUBLIC GET /fapi/v1/time params=None status=200
+2026-05-21 01:48:37 | INFO | trading_bot | Time synced. server_time=1779308316938 local_time=1779308317062 offset_ms=-124
+2026-05-21 01:48:37 | INFO | trading_bot | SIGNED POST /fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001', 'newOrderRespType': 'RESULT', 'timestamp': 1779308316938, 'recvWindow': 5000}
+2026-05-21 01:48:37 | INFO | trading_bot | SIGNED RESPONSE POST /fapi/v1/order status=200 body={"orderId":13169509447,"symbol":"BTCUSDT","status":"FILLED","clientOrderId":"zCyoFREnBprhNZwoonW01u","price":"0.00","avgPrice":"77600.500000","origQty":"0.0010","executedQty":"0.0010","cumQty":"0.0010","cumQuote":"77.600500","timeInForce":"GTC","type":"MARKET","reduceOnly":false,"closePosition":false,"side":"BUY","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"MARKET","priceMatch":"NONE","selfTradePreventionMode":"EXPIRE_MAKER","goodTillDate":0,"updateTime":1779308317141}
+2026-05-21 01:48:37 | INFO | trading_bot | Order placed successfully: {
+  "orderId": 13169509447,
+  "symbol": "BTCUSDT",
+  "status": "FILLED",
+  "clientOrderId": "zCyoFREnBprhNZwoonW01u",
+  "price": "0.00",
+  "avgPrice": "77600.500000",
+  "origQty": "0.0010",
+  "executedQty": "0.0010",
+  "cumQty": "0.0010",
+  "cumQuote": "77.600500",
+  "timeInForce": "GTC",
+  "type": "MARKET",
+  "reduceOnly": false,
+  "closePosition": false,
+  "side": "BUY",
+  "positionSide": "BOTH",
+  "stopPrice": "0.00",
+  "workingType": "CONTRACT_PRICE",
+  "priceProtect": false,
+  "origType": "MARKET",
+  "priceMatch": "NONE",
+  "selfTradePreventionMode": "EXPIRE_MAKER",
+  "goodTillDate": 0,
+  "updateTime": 1779308317141
+}
+2026-05-21 01:48:42 | INFO | trading_bot | Validated request: OrderRequest(symbol='BTCUSDT', side='SELL', order_type='LIMIT', quantity='0.001', price='100000')
+2026-05-21 01:48:43 | INFO | trading_bot | PUBLIC GET /fapi/v1/time params=None status=200
+2026-05-21 01:48:43 | INFO | trading_bot | Time synced. server_time=1779308323514 local_time=1779308323644 offset_ms=-130
+2026-05-21 01:48:43 | INFO | trading_bot | SIGNED POST /fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.001', 'newOrderRespType': 'RESULT', 'timeInForce': 'GTC', 'price': '100000', 'timestamp': 1779308323514, 'recvWindow': 5000}
+2026-05-21 01:48:43 | INFO | trading_bot | SIGNED RESPONSE POST /fapi/v1/order status=200 body={"orderId":13169509693,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"qph1E0pKHVgnklS6960sPR","price":"100000.00","avgPrice":"0.00","origQty":"0.0010","executedQty":"0.0000","cumQty":"0.0000","cumQuote":"0.000000","timeInForce":"GTC","type":"LIMIT","reduceOnly":false,"closePosition":false,"side":"SELL","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"LIMIT","priceMatch":"NONE","selfTradePreventionMode":"EXPIRE_MAKER","goodTillDate":0,"updateTime":1779308323728}
+2026-05-21 01:48:43 | INFO | trading_bot | Order placed successfully: {
+  "orderId": 13169509693,
+  "symbol": "BTCUSDT",
+  "status": "NEW",
+  "clientOrderId": "qph1E0pKHVgnklS6960sPR",
+  "price": "100000.00",
+  "avgPrice": "0.00",
+  "origQty": "0.0010",
+  "executedQty": "0.0000",
+  "cumQty": "0.0000",
+  "cumQuote": "0.000000",
+  "timeInForce": "GTC",
+  "type": "LIMIT",
+  "reduceOnly": false,
+  "closePosition": false,
+  "side": "SELL",
+  "positionSide": "BOTH",
+  "stopPrice": "0.00",
+  "workingType": "CONTRACT_PRICE",
+  "priceProtect": false,
+  "origType": "LIMIT",
+  "priceMatch": "NONE",
+  "selfTradePreventionMode": "EXPIRE_MAKER",
+  "goodTillDate": 0,
+  "updateTime": 1779308323728
+}
+2026-05-21 01:49:38 | INFO | trading_bot | Validated request: OrderRequest(symbol='BTCUSDT', side='SELL', order_type='LIMIT', quantity='0.001', price='100000')
+2026-05-21 01:49:39 | INFO | trading_bot | PUBLIC GET /fapi/v1/time params=None status=200
+2026-05-21 01:49:39 | INFO | trading_bot | Time synced. server_time=1779308378993 local_time=1779308379047 offset_ms=-54
+2026-05-21 01:49:39 | INFO | trading_bot | SIGNED POST /fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.001', 'newOrderRespType': 'RESULT', 'timeInForce': 'GTC', 'price': '100000', 'timestamp': 1779308378993, 'recvWindow': 5000}
+2026-05-21 01:49:39 | INFO | trading_bot | SIGNED RESPONSE POST /fapi/v1/order status=200 body={"orderId":13169512494,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"h3pyhaoam3J6Pg7EWU4bSN","price":"100000.00","avgPrice":"0.00","origQty":"0.0010","executedQty":"0.0000","cumQty":"0.0000","cumQuote":"0.000000","timeInForce":"GTC","type":"LIMIT","reduceOnly":false,"closePosition":false,"side":"SELL","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"LIMIT","priceMatch":"NONE","selfTradePreventionMode":"EXPIRE_MAKER","goodTillDate":0,"updateTime":1779308379123}
+2026-05-21 01:49:39 | INFO | trading_bot | Order placed successfully: {
+  "orderId": 13169512494,
+  "symbol": "BTCUSDT",
+  "status": "NEW",
+  "clientOrderId": "h3pyhaoam3J6Pg7EWU4bSN",
+  "price": "100000.00",
+  "avgPrice": "0.00",
+  "origQty": "0.0010",
+  "executedQty": "0.0000",
+  "cumQty": "0.0000",
+  "cumQuote": "0.000000",
+  "timeInForce": "GTC",
+  "type": "LIMIT",
+  "reduceOnly": false,
+  "closePosition": false,
+  "side": "SELL",
+  "positionSide": "BOTH",
+  "stopPrice": "0.00",
+  "workingType": "CONTRACT_PRICE",
+  "priceProtect": false,
+  "origType": "LIMIT",
+  "priceMatch": "NONE",
+  "selfTradePreventionMode": "EXPIRE_MAKER",
+  "goodTillDate": 0,
+  "updateTime": 1779308379123
+}
