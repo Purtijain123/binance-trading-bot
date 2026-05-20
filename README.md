@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Binance Futures Testnet Trading Bot
 
 A small Python 3 CLI app that places **MARKET** and **LIMIT** orders on Binance USD-M Futures Testnet, with validation, structured code, and logging.
@@ -105,3 +106,6 @@ python cli.py --symbol BTCUSDT --side SELL --type LIMIT --quantity 0.001 --price
 - The app uses direct REST calls via `requests`.
 - Signed endpoints include `timestamp`, `recvWindow`, and an HMAC SHA256 `signature`.
 - A server-time sync call is attempted before order placement to reduce timestamp errors.
+=======
+# binance-trading-bot
+>>>>>>> 61f91b8fb09843b03816d604b53286d0be55bbe4
